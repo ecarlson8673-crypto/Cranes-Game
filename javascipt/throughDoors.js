@@ -15,8 +15,9 @@ function hitDoor() {
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
             if (leftDoor == true) {
                 doorWentThrough = i;
+            } else {
+                onDoor = true;
             }
-            onDoor = true;
         }
 
         if (onDoor == true) {
