@@ -22,6 +22,8 @@ function hitDoor() {
 
     // show the current room and hide old room
     showCurrentRoom();
+
+    document.getElementById("ex").innerHTML = room;
 }
 
 // function to show room and hide old room
