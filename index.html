@@ -35,6 +35,98 @@
                 <div id="thinSpikeContainer0"></div>
                 <div id="wideSpikeContainer0"></div>
             </div>
+            <div id="room1">
+                <div id="thinSpikeContainer1"></div>
+                <div id="wideSpikeContainer1"></div>
+            </div>
+            <div id="room2">
+                <div id="thinSpikeContainer2"></div>
+                <div id="wideSpikeContainer2"></div>
+            </div>
+            <div id="room3">
+                <div id="thinSpikeContainer3"></div>
+                <div id="wideSpikeContainer3"></div>
+            </div>
+            <div id="room4">
+                <div id="thinSpikeContainer4"></div>
+                <div id="wideSpikeContainer4"></div>
+            </div>
+            <div id="room5">
+                <div id="thinSpikeContainer5"></div>
+                <div id="wideSpikeContainer5"></div>
+            </div>
+            <div id="room6">
+                <div id="thinSpikeContainer6"></div>
+                <div id="wideSpikeContainer6"></div>
+            </div>
+            <div id="room7">
+                <div id="thinSpikeContainer7"></div>
+                <div id="wideSpikeContainer7"></div>
+            </div>
+            <div id="room8">
+                <div id="thinSpikeContainer8"></div>
+                <div id="wideSpikeContainer8"></div>
+            </div>
+            <div id="room9">
+                <div id="thinSpikeContainer9"></div>
+                <div id="wideSpikeContainer9"></div>
+            </div>
+            <div id="room10">
+                <div id="thinSpikeContainer10"></div>
+                <div id="wideSpikeContainer10"></div>
+            </div>
+            <div id="room11">
+                <div id="thinSpikeContainer11"></div>
+                <div id="wideSpikeContainer11"></div>
+            </div>
+            <div id="room12">
+                <div id="thinSpikeContainer12"></div>
+                <div id="wideSpikeContainer12"></div>
+            </div>
+            <div id="room13">
+                <div id="thinSpikeContainer13"></div>
+                <div id="wideSpikeContainer13"></div>
+            </div>
+            <div id="room14">
+                <div id="thinSpikeContainer14"></div>
+                <div id="wideSpikeContainer14"></div>
+            </div>
+            <div id="room15">
+                <div id="thinSpikeContainer15"></div>
+                <div id="wideSpikeContainer15"></div>
+            </div>
+            <div id="room16">
+                <div id="thinSpikeContainer16"></div>
+                <div id="wideSpikeContainer16"></div>
+            </div>
+            <div id="room17">
+                <div id="thinSpikeContainer17"></div>
+                <div id="wideSpikeContainer17"></div>
+            </div>
+            <div id="room18">
+                <div id="thinSpikeContainer18"></div>
+                <div id="wideSpikeContainer18"></div>
+            </div>
+            <div id="room19">
+                <div id="thinSpikeContainer19"></div>
+                <div id="wideSpikeContainer19"></div>
+            </div>
+            <div id="room20">
+                <div id="thinSpikeContainer20"></div>
+                <div id="wideSpikeContainer20"></div>
+            </div>
+            <div id="room21">
+                <div id="thinSpikeContainer21"></div>
+                <div id="wideSpikeContainer21"></div>
+            </div>
+            <div id="room22">
+                <div id="thinSpikeContainer22"></div>
+                <div id="wideSpikeContainer22"></div>
+            </div>
+            <div id="room23">
+                <div id="thinSpikeContainer23"></div>
+                <div id="wideSpikeContainer23"></div>
+            </div>
         </div>
         </body>
     <script>
@@ -48,31 +140,35 @@
         var playerPosition = [];
 
         // size of game area
-        var height = 400;
-        var width = 800;
+        const height = 400;
+        const width = 800;
 
         // position of mouse
         var mouse = [];
 
         // gravity
-        var gravity = [0, -0.6];
+        const gravity = [0, -0.6];
 
         // the current face
-        var currentFace = `face${Math.ceil(Math.random() * 6)}`;
+        const currentFace = `face${Math.ceil(Math.random() * 6)}`;
 
         // the current room
         var room = 0;
 
         // number of obsticles in each room
-        var obstacleNumber = [1];
+        const obstacleNumber = [1];
 
         // the position of the spikes in each room, key: [room][x coord, y coord, rotation]
-        var thinSpikePosition = [
+        const thinSpikePosition = [
             [[200, 245, 180]]
         ];
-        var wideSpikePosition = [
+        const wideSpikePosition = [
             []
         ];
+
+        // the room character is going to based on room in and door hit
+        const roomFromDoor = [[3, "", 1, 2], [0, 5, "", 4], [7, 0, 4, ""], [20, 6, 0, 7], [2, 1, "", 8], ["", 10, 9, 1], [21, "", "", 3], ["", 3, 2, 11], ["", 4, 15, ""], [5, 18, "", ""], ["", "", 18, 5], ["", 7, "", 12], ["", 11, 13, ""], [12, "", "", 14], ["", 13, "", ""], [8, "", "", 16], ["", 15, 17, ""], [16, "", "", ""], [10, 19, "", 9], ["", "", "", 18], ["", 21, 3, ""], [22, "", 6, 20], ["", 23, 21, ""], ["", "", "", 22]];
+
     </script>
     <script src="javascipt/textPictures.js"></script>
     <script src="javascipt/initialize.js"></script>

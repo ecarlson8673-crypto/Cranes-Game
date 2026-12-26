@@ -3,13 +3,32 @@
 setInterval(hitDoor, 100);
 function hitDoor() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
-    
+
+    let door = "none";
+
     for (let i = 0; i < 4; i++) {
         let door = document.getElementsByClassName("door")[i].getBoundingClientRect();
 
         // check if player hit door
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
-            document.getElementById("ex").innerHTML = "hit door " + i;
+            door = i;
         }
     }
+
+    // if player hit door move to next room
+    if (door != "none") {
+        room = roomFromDoor[room][door];
+    }
+
+    // show the current room and hide old room
+    showCurrentRoom();
+}
+
+// function to show room and hide old room
+function showCurrentRoom() {
+    for (let i = 0; i < 23; i++) {
+        document.getElementById(`room${i}`).style.display = "none";
+    }
+
+    document.getElementById(`room${room}`).style.display = "none";
 }
