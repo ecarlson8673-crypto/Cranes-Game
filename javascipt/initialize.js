@@ -34,7 +34,7 @@
             div.innerHTML = thinSpike;
             div.style.left = `${thinSpikePosition[i][j][0]}px`;
             div.style.top = `${thinSpikePosition[i][j][1]}px`;
-            //div.style.transform = `rotate(${thinSpikePosition[i][j][2]}deg)`;
+            div.style.transform = `rotate(${thinSpikePosition[i][j][2]}deg)`;
             container.appendChild(div);
         }
     }
