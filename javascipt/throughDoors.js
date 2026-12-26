@@ -19,6 +19,7 @@ function hitDoor() {
     if (doorWentThrough != "none") {
         // move to next room
         if (roomFromDoor[room][doorWentThrough] != "") {
+            document.getElementById("ex").innerHTML = roomFromDoor[room][doorWentThrough] + "<br>" + doorWentThrough;
             room = roomFromDoor[room][doorWentThrough];
         }
 
@@ -43,8 +44,6 @@ function hitDoor() {
 
         // stop the character from moving
         moving = false;
-
-        document.getElementById("ex").innerHTML = room;
     }
 }
 
