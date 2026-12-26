@@ -1,6 +1,5 @@
 // when the player hits a door move them to the next room
 // check if player hit door
-let leftDoor = true;
 setInterval(hitDoor, 100);
 function hitDoor() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
@@ -11,19 +10,8 @@ function hitDoor() {
         let door = document.getElementsByClassName("door")[i].getBoundingClientRect();
 
         // check if player hit door
-        let onDoor = false;
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
-            if (leftDoor == true) {
-                doorWentThrough = i;
-            } else {
-                onDoor = true;
-            }
-        }
-
-        if (onDoor == true) {
-            leftDoor = false;
-        } else {
-            leftDoor = true;
+            doorWentThrough = i;
         }
     }
 
@@ -36,6 +24,22 @@ function hitDoor() {
 
         // show the current room and hide old room
         showCurrentRoom();
+
+        // move player
+        switch (doorWentThrough) {
+            case 0:
+                positionPlayer(playerPosition[0] + width - 6, playerPosition[1]);
+                break;
+            case 1:
+                positionPlayer(playerPosition[0], playerPosition[1] + height - 6);
+                break;
+            case 2:
+                positionPlayer(playerPosition[0] - width + 6, playerPosition[1]);
+                break;
+            case 3:
+                positionPlayer(playerPosition[0], playerPosition[1] - height + 6);
+                break;
+        }
     
         document.getElementById("ex").innerHTML = room;
     }
