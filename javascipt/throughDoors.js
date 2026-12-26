@@ -40,7 +40,10 @@ function hitDoor() {
                 positionPlayer(playerPosition[0], playerPosition[1] - height + character.height + 11);
                 break;
         }
-    
+
+        // stop the character from moving
+        moving = false;
+
         document.getElementById("ex").innerHTML = room;
     }
 }

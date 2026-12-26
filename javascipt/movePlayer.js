@@ -1,16 +1,9 @@
-// check if mouse moves
-/*document.addEventListener("mousemove", mouseMove);
-function mouseMove(event) {
-    mouse[0] = event.clientX;
-    mouse[1] = event.clientY;
-}*/
-
 // amount the character is moving by
 let xAmount = 0;
 let yAmount = 0;
 
 // check if character should be moving
-let moving = false;
+var moving = false;
 
 // check if mouse is released after press
 document.addEventListener("mouseup", mouseUp);
