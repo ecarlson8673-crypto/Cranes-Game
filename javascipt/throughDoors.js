@@ -18,12 +18,12 @@ function hitDoor() {
     // if player hit door move to next room
     if (door != "none") {
         room = roomFromDoor[room][door];
+
+        // show the current room and hide old room
+        showCurrentRoom();
+    
+        document.getElementById("ex").innerHTML = room;
     }
-
-    // show the current room and hide old room
-    showCurrentRoom();
-
-    document.getElementById("ex").innerHTML = room;
 }
 
 // function to show room and hide old room
@@ -32,5 +32,5 @@ function showCurrentRoom() {
         document.getElementById(`room${i}`).style.display = "none";
     }
 
-    document.getElementById(`room${room}`).style.display = "none";
+    document.getElementById(`room${room}`).style.display = "";
 }
