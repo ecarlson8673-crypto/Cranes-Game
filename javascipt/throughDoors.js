@@ -18,7 +18,9 @@ function hitDoor() {
     // if player hit door move to next room
     if (doorWentThrough != "none") {
         // move to next room
-        room = roomFromDoor[room][doorWentThrough];
+        if (roomFromDoor[room][doorWentThrough] != "") {
+            room = roomFromDoor[room][doorWentThrough];
+        }
 
         // show the current room and hide old room
         showCurrentRoom();
