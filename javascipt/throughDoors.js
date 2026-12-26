@@ -1,5 +1,6 @@
 // when the player hits a door move them to the next room
 // check if player hit door
+let leftDoor = true;
 setInterval(hitDoor, 100);
 function hitDoor() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
@@ -10,8 +11,18 @@ function hitDoor() {
         let door = document.getElementsByClassName("door")[i].getBoundingClientRect();
 
         // check if player hit door
+        let onDoor = false;
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
-            doorWentThrough = i;
+            if (leftDoor == true) {
+                doorWentThrough = i;
+            }
+            onDoor = true;
+        }
+
+        if (onDoor == true) {
+            leftDoor = false;
+        } else {
+            leftDoor = true;
         }
     }
 
