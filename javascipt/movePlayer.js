@@ -236,7 +236,7 @@ function hitSpike() {
         let spike = document.getElementById(`thinSpike${room}${i}`).getBoundingClientRect();
         
         // check if character is currently hitting spike i
-        if (character.top + character.height < spike.top || character.top > spike.top + spike.height || character.left + character.width < spike.left || character.left > spike.left + spike.width) {
+        if (!(character.top + character.height < spike.top || character.top > spike.top + spike.height || character.left + character.width < spike.left || character.left > spike.left + spike.width)) {
             document.getElementById("ex").innerHTML = "hit spike " + i;
             return false;
         }
