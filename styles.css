@@ -22,23 +22,23 @@ body {
     width: 150px;
     height: 10px;
 }
-#doorOne {
+#door0 {
     transform-origin: center;
     transform: rotate(90deg);
     left: -75px;
     top: 195px;
 }
-#doorTwo {
+#door1 {
     left: 325px;
     top: -5px;
 }
-#doorThree {
+#door2 {
     transform-origin: center;
     transform: rotate(90deg);
     left: 725px;
     top: 195px;
 }
-#doorFour {
+#door3 {
     left: calc(50% - 75px);
     top: calc(50% + 195px);
 }
