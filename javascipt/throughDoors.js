@@ -4,20 +4,21 @@ setInterval(hitDoor, 100);
 function hitDoor() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
 
-    let door = "none";
+    let doorWentThrough = "none";
 
     for (let i = 0; i < 4; i++) {
         let door = document.getElementsByClassName("door")[i].getBoundingClientRect();
 
         // check if player hit door
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
-            door = i;
+            doorWentThrough = i;
         }
     }
 
     // if player hit door move to next room
-    if (door != "none") {
-        room = roomFromDoor[room][door];
+    if (doorWentThrough != "none") {
+        // move to next room
+        room = roomFromDoor[room][doorWentThrough];
 
         // show the current room and hide old room
         showCurrentRoom();
