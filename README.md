@@ -1,7 +1,7 @@
 # NOTE:
 This game is still being made. This project is ment to test all components of the game to build the real game next week or the week after. Thanks for your understanding.
 
-# Moving
+# How to Move
 To move, press click the direction you want to go and the character will move. There is gravity pulling you down.
 
 # Doors
