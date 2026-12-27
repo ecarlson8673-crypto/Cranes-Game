@@ -1,8 +1,11 @@
+# Why I Made This
+In the past I have always liked making games that can be played many times and always be different like minesweeper or snake; games with a random element to them. For this game I decided to branch out and try to make a game that is constant with no random variables.
+
 # NOTE:
-This game is still being made. This project is ment to test all components of the game to build the real game next week or the week after. Thanks for your understanding.
+This game is still being made. This project is meant to test all components of the game to build the rest of the game next week or the week after. Thanks for your understanding.
 
 # How to Move
-To move, press click the direction you want to go and the character will move. There is gravity pulling you down.
+To move, use the mouse and click in the direction you want to go and the character will move. There is gravity pulling you down so you will move in a parabola.
 
 # Doors
 On the sides of the game area there are black rectangles that are doors to other rooms. To go through the doors land on them with the character. 

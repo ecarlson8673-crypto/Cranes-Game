@@ -136,7 +136,7 @@
             </div>
         </div>
 
-        <div id="map"></div>
+        <div id="map">This will be a map</div>
         </body>
     <script>
         // hide elements at beginning
@@ -147,6 +147,8 @@
         for (let i = 1; i < 24; i++) {
             document.getElementById(`room${i}`).style.display = "none";
         }
+
+        document.getElementById("map").style.display = "none";
 
         // global variables
         // position of character
