@@ -61,8 +61,8 @@ body {
     border-width: 5px;
 }
 
-/* room 1 */
-#obstacle10 {
+/* room 0 */
+#obstacle00 {
     left: 100px;
     top: 150px;
     width: 200px;

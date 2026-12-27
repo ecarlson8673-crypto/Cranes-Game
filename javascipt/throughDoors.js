@@ -49,7 +49,7 @@ function hitDoor() {
 
 // function to show room and hide old room
 function showCurrentRoom() {
-    for (let i = 1; i < 24; i++) {
+    for (let i = 0; i < 23; i++) {
         document.getElementById(`room${i}`).style.display = "none";
     }
 

@@ -24,7 +24,7 @@
     face.style.top = `${faceTop}px`;
 
     // add spikes to spike containers
-    for (let i = 1; i < thinSpikePosition.length + 1; i++) {
+    for (let i = 0; i < thinSpikePosition.length; i++) {
         let container = document.getElementById(`thinSpikeContainer${i}`);
 
         for (let j = 0; j < thinSpikePosition[i].length; j++) {
@@ -38,7 +38,7 @@
             container.appendChild(div);
         }
     }
-    for (let i = 1; i < wideSpikePosition.length + 1; i++) {
+    for (let i = 0; i < wideSpikePosition.length; i++) {
         let container = document.getElementById(`wideSpikeContainer${i}`);
 
         for (let j = 0; j < wideSpikePosition[i].length; j++) {

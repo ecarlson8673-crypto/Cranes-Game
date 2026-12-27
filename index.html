@@ -30,8 +30,12 @@
             </div>
         
             <!-- rooms -->
+            <div id="room0">
+                <div id="obstacle00" class="obstacle"></div>
+                <div id="thinSpikeContainer0"></div>
+                <div id="wideSpikeContainer0"></div>
+            </div>
             <div id="room1">
-                <div id="obstacle10" class="obstacle"></div>
                 <div id="thinSpikeContainer1"></div>
                 <div id="wideSpikeContainer1"></div>
             </div>
@@ -123,10 +127,6 @@
                 <div id="thinSpikeContainer23"></div>
                 <div id="wideSpikeContainer23"></div>
             </div>
-            <div id="room24">
-                <div id="thinSpikeContainer24"></div>
-                <div id="wideSpikeContainer24"></div>
-            </div>
         </div>
         </body>
     <script>
@@ -153,14 +153,13 @@
         const currentFace = `face${Math.ceil(Math.random() * 6)}`;
 
         // the current room
-        var room = 1;
+        var room = 0;
 
         // number of obsticles in each room
-        const obstacleNumber = [0, 1];
+        const obstacleNumber = [1];
 
         // the position of the spikes in each room, key: [room][x coord, y coord, rotation]
         const thinSpikePosition = [
-            [],
             [[200, 245, 180]]
         ];
         const wideSpikePosition = [
@@ -168,7 +167,7 @@
         ];
 
         // the room character is going to based on room in and door hit
-        const roomFromDoor = [[], [4, "", 2, 3], [1, 6, "", 5], [8, 1, 5, ""], [21, 7, 1, 8], [3, 2, "", 9], ["", 11, 10, 2], [22, "", "", 4], ["", 4, 3, 12], ["", 5, 16, ""], [6, 19, "", ""], ["", "", 19, 6], ["", 8, "", 13], ["", 12, 14, ""], [13, "", "", 15], ["", 14, "", ""], [9, "", "", 17], ["", 16, 18, ""], [17, "", "", ""], [11, 20, "", 10], ["", "", "", 19], ["", 22, 4, ""], [23, "", 7, 21], ["", 24, 22, ""], ["", "", "", 23]];
+        const roomFromDoor = [[3, "", 1, 2], [0, 5, "", 4], [7, 0, 4, ""], [20, 6, 0, 7], [2, 1, "", 8], ["", 10, 9, 1], [21, "", "", 3], ["", 3, 2, 11], ["", 4, 15, ""], [5, 18, "", ""], ["", "", 18, 5], ["", 7, "", 12], ["", 11, 13, ""], [12, "", "", 14], ["", 13, "", ""], [8, "", "", 16], ["", 15, 17, ""], [16, "", "", ""], [10, 19, "", 9], ["", "", "", 18], ["", 21, 3, ""], [22, "", 6, 20], ["", 23, 21, ""], ["", "", "", 22]];
     </script>
     <script src="javascipt/textPictures.js"></script>
     <script src="javascipt/initialize.js"></script>
