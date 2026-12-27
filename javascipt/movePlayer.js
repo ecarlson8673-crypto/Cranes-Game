@@ -111,7 +111,7 @@ function checkHit() {
 function hitObstacle() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
     
-    for (let i = 0; i < obstacleNumber[room]; i++) {    
+    for (let i = 1; i < obstacleNumber[room]; i++) {    
         let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
         let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
