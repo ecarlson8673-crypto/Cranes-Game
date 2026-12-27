@@ -130,7 +130,7 @@
             </div>
         </div>
         </body>
-    <script>
+    <script defer>
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
             document.getElementsByClassName("text")[i].style.display = "none";
@@ -221,9 +221,9 @@
         // the room character is going to based on room in and door hit
         const roomFromDoor = [[3, "none", 1, 2], [0, 5, "none", 4], [7, 0, 4, "none"], [20, 6, 0, 7], [2, 1, "none", 8], ["none", 10, 9, 1], [21, "none", "none", 3], ["", 3, 2, 11], ["none", 4, 15, "none"], [5, 18, "none", "none"], ["none", "none", 18, 5], ["none", 7, "none", 12], ["none", 11, 13, "none"], [12, "none", "none", 14], ["none", 13, "none", "none"], [8, "none", "none", 16], ["none", 15, 17, "none"], [16, "none", "none", "none"], [10, 19, "none", 9], ["none", "none", "none", 18], ["none", 21, 3, "none"], [22, "none", 6, 20], ["none", 23, 21, "none"], ["none", "none", "none", 22]];
     </script>
-    <script src="javascipt/textPictures.js"></script>
-    <script src="javascipt/initialize.js"></script>
-    <script src="javascipt/movePlayer.js"></script>
-    <script src="javascipt/throughDoors.js"></script>
-    <script src="javascipt/map.js"></script>
+    <script src="javascipt/textPictures.js" defer></script>
+    <script src="javascipt/initialize.js" defer></script>
+    <script src="javascipt/movePlayer.js" defer></script>
+    <script src="javascipt/throughDoors.js" defer></script>
+    <script src="javascipt/map.js" defer></script>
 </html>
