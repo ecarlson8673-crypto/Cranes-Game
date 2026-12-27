@@ -9,3 +9,7 @@ On the sides of the game area there are black rectangles that are doors to other
 Note: There is nothing in the other rooms and some of the doors do not lead to other rooms so the doors will not work. I will remove the doors in the future that do not go anywhere.
 
 # Spikes
+The spikes will kill you if you hit them. Currently that means you stop moving. In the future I will make it so you die and go back to where you started in the room.
+
+# Obstacles
+There is a gray rectangle in the first room. Like the walls the character can land on the rectangle and jump off of it. This will allow you to get to all of the doors.
