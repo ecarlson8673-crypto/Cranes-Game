@@ -88,3 +88,10 @@ body {
     border-style: solid;
     border-color: rgb(255, 255, 255);
 }
+
+#logo {
+  position: fixed;
+  right: 5px;
+  bottom: 0px;
+  z-index: 100;
+}
