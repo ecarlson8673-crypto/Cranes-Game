@@ -2,6 +2,4 @@
 document.addEventListener("keydown", keyDown);
 function keyDown(event) {
     let key = event.key;
-
-    document.getElementById("ex").innerHTML = key;
 }

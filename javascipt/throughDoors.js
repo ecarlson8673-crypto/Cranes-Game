@@ -19,7 +19,6 @@ function hitDoor() {
     if (doorWentThrough != "none") {
         // move to next room
         if (roomFromDoor[room][doorWentThrough] != "none") {
-            document.getElementById("ex").innerHTML = roomFromDoor[room][doorWentThrough] + "<br>" + doorWentThrough;
             room = roomFromDoor[room][doorWentThrough];
         }
 
