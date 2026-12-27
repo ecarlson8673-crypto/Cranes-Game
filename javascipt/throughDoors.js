@@ -18,8 +18,8 @@ function hitDoor() {
     // if player hit door move to next room
     if (doorWentThrough != "none") {
         // move to next room
+        document.getElementById("ex").innerHTML = roomFromDoor[room][doorWentThrough] + "<br>" + doorWentThrough;
         if (roomFromDoor[room][doorWentThrough] != "") {
-            document.getElementById("ex").innerHTML = roomFromDoor[room][doorWentThrough] + "<br>" + doorWentThrough;
             room = roomFromDoor[room][doorWentThrough];
         }
 
