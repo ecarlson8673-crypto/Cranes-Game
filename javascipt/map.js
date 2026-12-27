@@ -2,4 +2,14 @@
 document.addEventListener("keydown", keyDown);
 function keyDown(event) {
     let key = event.key;
+
+    // show map on m key press
+    if (key == "m") {
+        if (showMap == true) {
+            document.getElementById("map").style.display = "";
+        } else {
+            document.getElementById("map").style.display = "none";
+        }
+        showMap = !showMap;
+    }
 }
