@@ -44,6 +44,7 @@
                 <div id="wideSpikeContainer2"></div>
             </div>
             <div id="room3">
+                <div id="obstacle30"></div>
                 <div id="thinSpikeContainer3"></div>
                 <div id="wideSpikeContainer3"></div>
             </div>
@@ -133,6 +134,10 @@
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
             document.getElementsByClassName("text")[i].style.display = "none";
+        }
+
+        for (let i = 1; i < 24; i++) {
+            document.getElementById(`room${i}`).style.display = "none";
         }
 
         // global variables
