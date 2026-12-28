@@ -1,58 +1,58 @@
 document.getElementById("face1").innerHTML = 
-`<pre>
+`<b><pre>
  __
 (00)
 ----
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face2").innerHTML = 
-`<pre>
+`<b><pre>
  __
 [00]
  ''
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face3").innerHTML = 
-`<pre>
+`<b><pre>
 ^__^
 \\00/
  \\/
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face4").innerHTML = 
-`<pre>
+`<b><pre>
  __
 /00\\
 \\--/
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face5").innerHTML = 
-`<pre>
+`<b><pre>
  __
 [00]
  ||
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face6").innerHTML = 
-`<pre>
+`<b><pre>
  \\/
 [00]
 ----
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face7").innerHTML = 
-`<pre>
+`<b><pre>
  __
 (00)
  \\/
-</pre>`;
+</pre></b>`;
 
 document.getElementById("face8").innerHTML = 
-`<pre>
+`<b><pre>
  /\\
 (00)
  __
-</pre>`;
+</pre></b>`;
 
 const thinSpike = 
 `<pre>
