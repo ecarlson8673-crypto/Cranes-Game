@@ -73,6 +73,7 @@ body {
     text-align: center;
     font-size: 25px;
     color: rgb(0, 0, 0);
+    margin-top: 10px;
 }
 #moreTitle {
     text-align: center;
@@ -80,9 +81,12 @@ body {
 }
 .key {
     position: absolute;
-    width: 10px;
+    width: 8px;
     height: 30px;
     background-color: rgb(190, 190, 190);
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(0, 0, 0);
 }
 #key1 {
     left: calc(25% - 5px);
