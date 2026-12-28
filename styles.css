@@ -75,12 +75,12 @@ body {
     z-index: 10;
 }
 #cover1 {
-    left: calc(50% - 40px);
+    left: calc(50% + 40px);
     top: 260px;
 }
 #cover2 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 40px);
+    top: 297.5px;
 }
 #cover3 {
     left: calc(50% );
