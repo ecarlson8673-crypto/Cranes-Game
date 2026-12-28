@@ -67,6 +67,103 @@ body {
     text-align: center;
     z-index: 9;
 }
+.mapCover {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(205, 205, 205);
+}
+#cover1 {
+    left: calc(50% + 25px);
+    top: 400px;
+}
+#cover2 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover3 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover4 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover5 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover6 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover7 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover8 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover9 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover10 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover11 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover12 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover13 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover14 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover15 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover16 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover17 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover18 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover19 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover20 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover21 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover22 {
+    left: calc(50% );
+    top: calc(50% );
+}
+#cover23 {
+    left: calc(50% );
+    top: calc(50% );
+}
 
 #logo {
     position: fixed;
