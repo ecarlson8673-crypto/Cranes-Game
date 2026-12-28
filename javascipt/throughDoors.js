@@ -34,10 +34,10 @@ function hitDoor() {
                 positionPlayer(playerPosition[0], height - character.height - 6);
                 break;
             case 2:
-                positionPlayer(width + character.width + 6, playerPosition[1]);
+                positionPlayer(character.width + 6, playerPosition[1]);
                 break;
             case 3:
-                positionPlayer(playerPosition[0], height + character.height + 6);
+                positionPlayer(playerPosition[0], character.height + 6);
                 break;
         }
 
