@@ -56,59 +56,6 @@ body {
     border-color: rgb(0, 0, 0);
 }
 
-.obstacle {
-    position: absolute;
-    background-color: rgb(170, 170, 180);
-    border-style: solid;
-    border-color: rgb(100, 100, 100);
-    border-width: 5px;
-}
-
-/* room 0 */
-#obstacle00 {
-    left: 200px;
-    top: 100px;
-    width: 400px;
-    height: 150px;
-    text-align: center;
-    font-size: 25px;
-    color: rgb(0, 0, 0);
-    margin-top: 5px;
-}
-#moreTitle {
-    text-align: center;
-    font-size: 20px;
-}
-.key {
-    position: absolute;
-    width: 8px;
-    height: 30px;
-    background-color: rgb(190, 190, 190);
-    border-style: solid;
-    border-width: 1px;
-    border-color: rgb(0, 0, 0);
-}
-#key1 {
-    left: calc(25% - 5px);
-    top: 100px;
-}
-#key2 {
-    left: calc(50% - 5px);
-    top: 100px;
-}
-#key3 {
-    left: calc(75% - 5px);
-    top: 100px;
-}
-
-/* room 3 */
-#obstacle30 {
-    left: 500px;
-    top: 70px;
-    width: 50px;
-    height: 80px;
-}
-
 #map {
     position: absolute;
     left: 0px;
@@ -120,17 +67,17 @@ body {
     z-index: 9;
 }
 
+#logo {
+    position: fixed;
+    right: 5px;
+    bottom: 0px;
+    z-index: 100;
+}
+
 #ex {
     position: absolute;
     bottom: 0px;
     border-style: solid;
     border-color: rgb(255, 255, 255);
     z-index: 10;
-}
-
-#logo {
-  position: fixed;
-  right: 5px;
-  bottom: 0px;
-  z-index: 100;
 }

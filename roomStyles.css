@@ -1,0 +1,98 @@
+/* these are the styles for the obstacles and other elements for the rooms */
+
+.obstacle {
+    position: absolute;
+    background-color: rgb(170, 170, 180);
+    border-style: solid;
+    border-color: rgb(100, 100, 100);
+    border-width: 5px;
+}
+
+/* room 0 */
+#obstacle00 {
+    left: 200px;
+    top: 100px;
+    width: 400px;
+    height: 150px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    margin-top: 7px;
+}
+#moreTitle {
+    text-align: center;
+    font-size: 20px;
+}
+.key {
+    position: absolute;
+    width: 8px;
+    height: 30px;
+    background-color: rgb(190, 190, 190);
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(0, 0, 0);
+}
+#key1 {
+    left: calc(25% - 5px);
+    top: 100px;
+}
+#key2 {
+    left: calc(50% - 5px);
+    top: 100px;
+}
+#key3 {
+    left: calc(75% - 5px);
+    top: 100px;
+}
+
+/* room 1*/
+
+/* room 2*/
+
+/* room 3 */
+#obstacle30 {
+    left: 500px;
+    top: 70px;
+    width: 50px;
+    height: 80px;
+}
+
+/* room 4*/
+
+/* room 5*/
+
+/* room 6*/
+
+/* room 7*/
+
+/* room 8*/
+
+/* room 9*/
+
+/* room 10*/
+
+/* room 11*/
+
+/* room 12*/
+
+/* room 13*/
+
+/* room 14*/
+
+/* room 15*/
+
+/* room 16*/
+
+/* room 17*/
+
+/* room 18*/
+
+/* room 19*/
+
+/* room 20*/
+
+/* room 21*/
+
+/* room 22*/
+
+/* room 23*/
