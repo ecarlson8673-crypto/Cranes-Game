@@ -114,6 +114,12 @@
 /* room 19*/
 
 /* room 20*/
+#obstacle200 {
+    left: 100px;
+    top: 200px;
+    width: 300px;
+    height: 100px;
+}
 
 /* room 21*/
 
