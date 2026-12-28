@@ -119,52 +119,52 @@ body {
     top: 410px;
 }
 #cover12 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 135px);
+    top: 485px;
 }
 #cover13 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 45px);
+    top: 485px;
 }
 #cover14 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 45px);
+    top: 560px;
 }
 #cover15 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 135px);
+    top: 410px;
 }
 #cover16 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 135px);
+    top: 485px;
 }
 #cover17 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 225px);
+    top: 485px;
 }
 #cover18 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 135px);
+    top: 110px;
 }
 #cover19 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 135px);
+    top: 35px;
 }
 #cover20 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 225px);
+    top: 260px;
 }
 #cover21 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 225px);
+    top: 185px;
 }
 #cover22 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 315px);
+    top: 185px;
 }
 #cover23 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 315px);
+    top: 110px;
 }
 
 #logo {
