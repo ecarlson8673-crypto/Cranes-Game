@@ -69,30 +69,30 @@ body {
 }
 .mapCover {
     position: absolute;
-    width: 80px;
+    width: 90px;
     height: 75px;
     background-color: rgb(205, 205, 20);
     z-index: 10;
 }
 #cover1 {
-    left: calc(50% + 40px);
+    left: calc(50% + 45px);
     top: 260px;
 }
 #cover2 {
-    left: calc(50% - 40px);
-    top: 297.5px;
+    left: calc(50% - 45px);
+    top: 335px;
 }
 #cover3 {
-    left: calc(50% - 120px);
+    left: calc(50% - 130px);
     top: 260px;
 }
 #cover4 {
-    left: calc(50% + 40px);
-    top: 297.5px;
+    left: calc(50% + 45px);
+    top: 335px;
 }
 #cover5 {
-    left: calc(50% + 40px);
-    top: 222.5px;
+    left: calc(50% + 45px);
+    top: 185px;
 }
 #cover6 {
     left: calc(50% );
