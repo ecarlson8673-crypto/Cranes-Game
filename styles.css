@@ -72,6 +72,12 @@ body {
     height: 150px;
     text-align: center;
     font-size: 25px;
+    color: rgb(0, 0, 0);
+}
+
+#moreTitle {
+    text-align: center;
+    font-size: 20px;
 }
 
 /* room 3 */
