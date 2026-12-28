@@ -28,16 +28,16 @@ function hitDoor() {
         // move player
         switch (doorWentThrough) {
             case 0:
-                positionPlayer(width - character.width - 6, playerPosition[1]);
+                positionPlayer(width - (character.width / 2) - 6, playerPosition[1]);
                 break;
             case 1:
-                positionPlayer(playerPosition[0], height - character.height - 6);
+                positionPlayer(playerPosition[0], height - (character.height / 2) - 6);
                 break;
             case 2:
-                positionPlayer(6, playerPosition[1]);
+                positionPlayer((character.width / 2) + 6, playerPosition[1]);
                 break;
             case 3:
-                positionPlayer(playerPosition[0], 6);
+                positionPlayer(playerPosition[0], (character.height / 2) + 6);
                 break;
         }
 
