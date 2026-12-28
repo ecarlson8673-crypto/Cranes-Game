@@ -71,7 +71,7 @@ body {
     position: absolute;
     width: 100px;
     height: 100px;
-    background-color: rgb(205, 205, 205);
+    background-color: rgb(205, 205, 20);
 }
 #cover1 {
     left: calc(50% + 25px);
