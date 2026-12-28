@@ -68,6 +68,7 @@ body {
     z-index: 9;
 }
 .mapCover {
+    position: absolute;
     width: 100px;
     height: 100px;
     background-color: rgb(205, 205, 205);
