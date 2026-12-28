@@ -17,8 +17,8 @@
     playerPosition[1] = height - characterHeight + 18;
 
     let face = document.getElementById(currentFace);
-    let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
-    let faceTop = character.offsetTop - (characterHeight / 2) - 3;
+    let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 10;
+    let faceTop = character.offsetTop - 4;
     face.style.display = "";
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
