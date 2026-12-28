@@ -83,16 +83,16 @@ body {
     top: 297.5px;
 }
 #cover3 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 120px);
+    top: 260px;
 }
 #cover4 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 40px);
+    top: 297.5px;
 }
 #cover5 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 40px);
+    top: 222.5px;
 }
 #cover6 {
     left: calc(50% );
