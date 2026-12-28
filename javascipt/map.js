@@ -2,42 +2,42 @@ document.getElementById("map").innerHTML =
 `<pre><br>
                                                             ________            
                                                             |      |            
-                                                            |      |            
+                                                            |   <span id="mapRoom19"> </span>  |            
                                                             |______|            
                                                                ||               
 ________                                        ________    ___||___            
 |      |                                        |      |____|      |            
-|      |                                        |      |____|      |            
+|   <span id="mapRoom23"> </span>  |                                        |   <span id="mapRoom10"> </span>  |____|   <span id="mapRoom18"> </span>  |            
 |______|                                        |______|    |______|            
    ||                                              ||          ||               
 ___||___    ________    ________                ___||___    ___||___            
 |      |____|      |____|      |                |      |____|      |            
-|      |____|      |____|      |                |      |____|      |            
+|   <span id="mapRoom22"> </span>  |____|   <span id="mapRoom21"> </span>  |____|   <span id="mapRoom6"> </span>  |                |   <span id="mapRoom5"> </span>  |____|   <span id="mapRoom9"> </span>  |            
 |______|    |______|    |______|                |______|    |______|            
                ||          ||                      ||                           
             ___||___    ___||___    ________    ___||___                        
             |      |____|      |____|      |____|      |                        
-            |      |____|      |____|      |____|      |                        
+            |   <span id="mapRoom20"> </span>  |____|   <span id="mapRoom3"> </span>  |____|   <span id="mapRoom0"> </span>  |____|   <span id="mapRoom1"> </span>  |                        
             |______|    |______|    |______|    |______|                        
                            ||          ||          ||                           
                         ___||___    ___||___    ___||___                        
                         |      |____|      |____|      |                        
-                        |      |____|      |____|      |                        
+                        |   <span id="mapRoom7"> </span>  |____|   <span id="mapRoom2"> </span>  |____|   <span id="mapRoom4"> </span>  |                        
                         |______|    |______|    |______|                        
                            ||                      ||                           
                         ___||___                ___||___    ________            
                         |      |                |      |____|      |            
-                        |      |                |      |____|      |            
+                        |   <span id="mapRoom11"> </span>  |                |   <span id="mapRoom8"> </span>  |____|   <span id="mapRoom15"> </span>  |            
                         |______|                |______|    |______|            
                            ||                                  ||               
                         ___||___    ________                ___||___    ________
                         |      |____|      |                |      |____|      |
-                        |      |____|      |                |      |____|      |
+                        |   <span id="mapRoom12"> </span>  |____|   <span id="mapRoom13"> </span>  |                |   <span id="mapRoom16"> </span>  |____|   <span id="mapRoom17"> </span>  |
                         |______|    |______|                |______|    |______|
                                        ||                                       
                                     ___||___                                    
                                     |      |                                    
-                                    |      |                                    
+                                    |   <span id="mapRoom14"> </span>  |                                    
                                     |______|                                    
 </pre>
 <div id="cover1" class="mapCover"></div>

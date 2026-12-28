@@ -17,6 +17,9 @@ function hitDoor() {
 
     // if player hit door move to next room
     if (doorWentThrough != "none") {
+        // remove position from previous room on map
+        document.getElementById(`mapRoom${room}`).innerHTML = " ";
+
         // move to next room
         if (roomFromDoor[room][doorWentThrough] != "none") {
             room = roomFromDoor[room][doorWentThrough];
@@ -27,6 +30,7 @@ function hitDoor() {
 
         // reveal room on map
         document.getElementById(`cover${room}`).style.display = "none";
+        document.getElementById(`mapRoom${room}`).innerHTML = "X";
 
         // move player
         switch (doorWentThrough) {
