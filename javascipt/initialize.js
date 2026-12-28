@@ -18,7 +18,7 @@
 
     let face = document.getElementById(currentFace);
     let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - (face.getBoundingClientRect().width / 2);
-    let faceTop = character.offsetTop + (characterHeight / 2) - (face.getBoundingClientRect().height / 2;
+    let faceTop = character.offsetTop + (characterHeight / 2) - (face.getBoundingClientRect().height / 2);
     face.style.display = "";
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
