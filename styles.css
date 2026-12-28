@@ -71,7 +71,7 @@ body {
     position: absolute;
     width: 90px;
     height: 75px;
-    background-color: rgb(205, 205, 20);
+    background-color: rgb(205, 205, 205);
     z-index: 10;
 }
 #cover1 {

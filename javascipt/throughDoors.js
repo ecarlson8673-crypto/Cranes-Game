@@ -25,6 +25,9 @@ function hitDoor() {
         // show the current room and hide old room
         showCurrentRoom();
 
+        // reveal room on map
+        document.getElementById(`cover${room}`).style.display = "none";
+
         // move player
         switch (doorWentThrough) {
             case 0:
