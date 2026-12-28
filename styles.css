@@ -83,7 +83,7 @@ body {
     top: 335px;
 }
 #cover3 {
-    left: calc(50% - 130px);
+    left: calc(50% - 135px);
     top: 260px;
 }
 #cover4 {
@@ -95,28 +95,28 @@ body {
     top: 185px;
 }
 #cover6 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 135px);
+    top: 185px;
 }
 #cover7 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 135px);
+    top: 335px;
 }
 #cover8 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 45px);
+    top: 410px;
 }
 #cover9 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 135px);
+    top: 185px;
 }
 #cover10 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% + 45px);
+    top: 110px;
 }
 #cover11 {
-    left: calc(50% );
-    top: calc(50% );
+    left: calc(50% - 135px);
+    top: 410px;
 }
 #cover12 {
     left: calc(50% );
