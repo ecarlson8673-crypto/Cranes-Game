@@ -1,5 +1,5 @@
 document.getElementById("map").innerHTML =
-`<pre>
+`<pre><br>
                                                             ________
                                                             |      |
                                                             |      |
