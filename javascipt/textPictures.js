@@ -40,6 +40,20 @@ document.getElementById("face6").innerHTML =
 ----
 </pre>`;
 
+document.getElementById("face7").innerHTML = 
+`<pre>
+ __
+(00)
+ \\/
+</pre>`;
+
+document.getElementById("face8").innerHTML = 
+`<pre>
+ /\\
+(00)
+ __
+</pre>`;
+
 const thinSpike = 
 `<pre>
  /\\

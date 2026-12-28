@@ -38,7 +38,7 @@ body {
 #door2 {
     transform-origin: center;
     transform: rotate(90deg);
-    left: 700px;
+    left: 750px;
     top: 195px;
 }
 #door3 {
