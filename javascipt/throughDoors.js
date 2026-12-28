@@ -52,5 +52,14 @@ function showCurrentRoom() {
         document.getElementById(`room${i}`).style.display = "none";
     }
 
+    // hide and show doors that are needed
+    for (let i = 0; i < 4; i++) {
+        if (roomFromDoor[room][i] == "none") {
+            document.getElementsByClassName("door")[i].style.display = "none";
+        } else {
+            document.getElementsByClassName("door")[i].style.display = "";
+        }
+    }
+
     document.getElementById(`room${room}`).style.display = "";
 }
