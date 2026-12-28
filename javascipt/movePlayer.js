@@ -68,11 +68,11 @@ function positionPlayer(x, y) {
     let face = document.getElementById(currentFace);
 
     // update screen of player position
-    character.style.left = `${x - 23}px`;
-    character.style.top = `${y - 23}px`;
+    character.style.left = `${x - 18}px`;
+    character.style.top = `${y - 18}px`;
     
-    face.style.left = `${x + 11 - 23}px`;
-    face.style.top = `${y - 3 - 23}px`;
+    face.style.left = `${x + 8 - 18}px`;
+    face.style.top = `${y - 3 - 18}px`;
 }
 
 // function to check if character hit a wall
