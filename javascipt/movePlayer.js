@@ -72,7 +72,7 @@ function positionPlayer(x, y) {
     character.style.top = `${y - 18}px`;
     
     face.style.left = `${x + 10 - 18}px`;
-    face.style.top = `${y - 4 - 18}px`;
+    face.style.top = `${y - 3 - 18}px`;
 }
 
 // function to check if character hit a wall
