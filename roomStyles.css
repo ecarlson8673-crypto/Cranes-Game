@@ -256,5 +256,11 @@
 }
 
 /* room 22*/
+#obstacle22_0 {
+    left: 600px;
+    top: 325px;
+    height: 20px;
+    width: 50px;
+}
 
 /* room 23*/
