@@ -1,4 +1,7 @@
 {
+    // show current room player is starting in
+    document.getElementById(`room${room}`).style.display = "";
+
     // center game area
     let screenX = window.innerWidth;
     let screenY = window.innerHeight;
