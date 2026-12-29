@@ -9,7 +9,7 @@
 }
 
 /* room 0 */
-#obstacle0-0 {
+#obstacle0_0 {
     left: 200px;
     top: 100px;
     width: 400px;
@@ -50,31 +50,31 @@
 /* room 2*/
 
 /* room 3 */
-#obstacle3-0 {
+#obstacle3_0 {
     left: 600px;
     top: 70px;
     width: 25px;
     height: 80px;
 }
-#obstacle3-1 {
+#obstacle3_1 {
     left: 500px;
     top: 150px;
     width: 25px;
     height: 80px;
 }
-#obstacle3-2 {
+#obstacle3_2 {
     left: 340px;
     top: 100px;
     width: 25px;
     height: 80px;
 }
-#obstacle3-3 {
+#obstacle3_3 {
     left: 200px;
     top: 250px;
     width: 25px;
     height: 80px;
 }
-#obstacle3-4 {
+#obstacle3_4 {
     left: 100px;
     top: 80px;
     width: 25px;
@@ -114,13 +114,13 @@
 /* room 19*/
 
 /* room 20*/
-#obstacle20-0 {
+#obstacle20_0 {
     left: 130px;
     top: 100px;
     width: 300px;
     height: 180px;
 }
-#obstacle20-1 {
+#obstacle20_1 {
     left: 500px;
     top: 300px;
     width: 25px;
@@ -128,193 +128,193 @@
 }
 
 /* room 21*/
-#obstacle21-0 {
+#obstacle21_0 {
     left: 90px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-1 {
+#obstacle21_1 {
     left: 190px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-2 {
+#obstacle21_2 {
     left: 290px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-3 {
+#obstacle21_3 {
     left: 390px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-4 {
+#obstacle21_4 {
     left: 490px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-5 {
+#obstacle21_5 {
     left: 590px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-6 {
+#obstacle21_6 {
     left: 690px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-7 {
+#obstacle21_7 {
     left: 790px;
     top: 90px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-8 {
+#obstacle21_8 {
     left: 90px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-9 {
+#obstacle21_9 {
     left: 190px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-10 {
+#obstacle21_10 {
     left: 290px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-11 {
+#obstacle21_11 {
     left: 390px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-12 {
+#obstacle21_12 {
     left: 490px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-13 {
+#obstacle21_13 {
     left: 590px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-14 {
+#obstacle21_14 {
     left: 690px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-15 {
+#obstacle21_15 {
     left: 790px;
     top: 190px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-16 {
+#obstacle21_16 {
     left: 90px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-17 {
+#obstacle21_17 {
     left: 190px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-18 {
+#obstacle21_18 {
     left: 290px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-19 {
+#obstacle21_19 {
     left: 390px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-20 {
+#obstacle21_20 {
     left: 490px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-21 {
+#obstacle21_21 {
     left: 590px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-22 {
+#obstacle21_22 {
     left: 690px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-23 {
+#obstacle21_23 {
     left: 790px;
     top: 290px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-24 {
+#obstacle21_24 {
     left: 90px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-25 {
+#obstacle21_25 {
     left: 190px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-26 {
+#obstacle21_26 {
     left: 290px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-27 {
+#obstacle21_27 {
     left: 390px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-28 {
+#obstacle21_28 {
     left: 490px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-29 {
+#obstacle21_29 {
     left: 590px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-30 {
+#obstacle21_30 {
     left: 690px;
     top: 390px;
     width: 20px;
     height: 20px;
 }
-#obstacle21-31 {
+#obstacle21_31 {
     left: 790px;
     top: 390px;
     width: 20px;
