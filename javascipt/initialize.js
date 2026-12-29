@@ -30,7 +30,7 @@
         for (let j = 0; j < thinSpikePosition[i].length; j++) {
             let div = document.createElement("div");
             div.classList.add("text");
-            div.id = `thinSpike${i}${j}`;
+            div.id = `thinSpike${i}_${j}`;
             div.innerHTML = thinSpike;
             div.style.left = `${thinSpikePosition[i][j][0]}px`;
             div.style.top = `${thinSpikePosition[i][j][1]}px`;

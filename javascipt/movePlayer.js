@@ -113,7 +113,7 @@ function hitObstacle() {
     
     for (let i = 0; i < obstacleNumber[room]; i++) {    
         let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
-        let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
+        let obstacle = document.getElementById(`obstacle${room}_${i}`).getBoundingClientRect();
 
         // if character is touching obstacle then check which side else continue to next obstacle
         if (character.top + character.height < obstacle.top || character.top > obstacle.top + obstacle.height || character.left + character.width < obstacle.left || character.left > obstacle.left + obstacle.width) {
@@ -226,7 +226,7 @@ function hitSpike() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
 
     for (let i = 0; i < thinSpikePosition[room].length; i++) {
-        let spike = document.getElementById(`thinSpike${room}${i}`).getBoundingClientRect();
+        let spike = document.getElementById(`thinSpike${room}_${i}`).getBoundingClientRect();
         
         // check if character is currently hitting spike i
         if (!(character.top + character.height < spike.top + 5 || character.top > spike.top + (spike.height - 10) || character.left + character.width < spike.left + 4 || character.left > spike.left + (spike.width - 8))) {
