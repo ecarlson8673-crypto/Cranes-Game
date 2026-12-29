@@ -50,6 +50,27 @@ function hitDoor() {
 
         // stop the character from moving
         moving = false;
+
+        // if in key room increase number of keys found
+        if (room == 23) {
+            keysFound[0] = true;
+            document.getElementById("key1").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+        } else if (room == 14) {
+            keysFound[1] = true;
+            document.getElementById("key2").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+        } else if (room == 17) {
+            keysFound[2] = true;
+            document.getElementById("key3").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+        }
+
+        // update number of keys found on intro screen
+        let numberOfKeys = 0;
+        for (let i = 0; i < keysFound.length; i++) {
+            if (keysFound[i] == true) {
+                numberOfKeys++;
+            }
+        }
+        document.getElementById("keyNumberFound").innerHTML = numberOfKeys;
     }
 }
 

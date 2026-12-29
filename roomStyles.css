@@ -1,4 +1,4 @@
-/* these are the styles for the obstacles and other elements for the rooms */
+/* these are the styles for the obstacles for the rooms */
 
 .obstacle {
     position: absolute;
@@ -294,3 +294,13 @@
 }
 
 /* room 23*/
+#obstacle23_0 {
+    left: 200px;
+    top: 100px;
+    width: 400px;
+    height: 150px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    margin-top: 7px;
+}
