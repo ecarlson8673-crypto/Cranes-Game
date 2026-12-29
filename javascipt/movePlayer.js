@@ -112,7 +112,7 @@ function hitObstacle() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
     
     for (let i = 0; i < obstacleNumber[room]; i++) {    
-        let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
+        let obstaclePosition = document.getElementById(`obstacle${room}_${i}`);
         let obstacle = document.getElementById(`obstacle${room}_${i}`).getBoundingClientRect();
 
         // if character is touching obstacle then check which side else continue to next obstacle
