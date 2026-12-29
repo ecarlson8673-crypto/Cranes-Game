@@ -38,18 +38,4 @@
             container.appendChild(div);
         }
     }
-    for (let i = 0; i < wideSpikePosition.length; i++) {
-        let container = document.getElementById(`wideSpikeContainer${i}`);
-
-        for (let j = 0; j < wideSpikePosition[i].length; j++) {
-            let div = document.createElement("div");
-            div.classList.add("text");
-            div.id = `wideSpike${i}${j}`;
-            div.innerHTML = wideSpike;
-            div.style.left = `${wideSpikePosition[i][j][0]}px`;
-            div.style.top = `${wideSpikePosition[i][j][1]}px`;
-            div.style.transform = `rotate(${wideSpikePosition[i][j][2]}deg)`;
-            container.appendChild(div);
-        }
-    }
 }

@@ -60,14 +60,6 @@ const thinSpike =
 //\\\\
 </pre>`;
 
-const wideSpike =
-`<pre>
-\\
-\\\\
-//
-/
-</pre>`;
-
 const straightTorch =
 `<pre>
 woi
