@@ -70,6 +70,7 @@
             </div>
             <div id="room6">
                 <div id="obstacle6_0" class="obstacle"></div>
+                <div id="obstacle6_1" class="obstacle"></div>
                 <div id="thinSpikeContainer6"></div>
             </div>
             <div id="room7">
@@ -193,11 +194,11 @@
         const currentFace = `face${Math.ceil(Math.random() * 8)}`;
 
         // the current room
-        var room = 22;
+        var room = 6;
 
         // number of obsticles in each room
                        // room: 0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15 16 17 18 19 20 21  22 23
-        const obstacleNumber = [1, 0, 0, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 21, 6, 1];
+        const obstacleNumber = [1, 0, 0, 5, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 21, 6, 1];
 
         // the position of the spikes in each room, key: [room][x coord, y coord, rotation]
 /*room*/const thinSpikePosition = [
