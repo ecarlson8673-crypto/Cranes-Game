@@ -40,6 +40,7 @@ ___||___    ________    ________                ___||___    ___||___
                                     |   <span id="mapRoom14"> </span>  |                                    
                                     |______|                                    
 </pre>
+<div id="cover0"></div>
 <div id="cover1" class="mapCover"></div>
 <div id="cover2" class="mapCover"></div>
 <div id="cover3" class="mapCover"></div>
