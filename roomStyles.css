@@ -86,6 +86,12 @@
 /* room 5*/
 
 /* room 6*/
+#obstacle6_0 {
+    left: 600px;
+    top: 100px;
+    width: 30px;
+    height: 300px;
+}
 
 /* room 7*/
 
