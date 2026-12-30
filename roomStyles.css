@@ -50,9 +50,21 @@
 /* room 2*/
 #obstacle2_0 {
     left: 300px;
-    top: 200px;
+    top: 100px;
     width: 200px;
     height: 100px;
+}
+#obstacle2_1 {
+    left: 100px;
+    top: 220px;
+    width: 100px;
+    height: 10px;
+}
+#obstacle2_2 {
+    left: 600px;
+    top: 220px;
+    width: 100px;
+    height: 10px;
 }
 
 /* room 3 */
