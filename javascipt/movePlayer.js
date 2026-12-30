@@ -232,11 +232,11 @@ function hitSpike() {
         if (!(character.top + character.height < spike.top + 5 || character.top > spike.top + (spike.height - 10) || character.left + character.width < spike.left + 4 || character.left > spike.left + (spike.width - 8))) {
             // move player to door they came in through if die
             if (enterDoor == 0) {
-                positionPlayer(width - (character.width / 2) - 7, height - (cahracter.height / 2));
+                positionPlayer(width - (character.width / 2) - 7, height - (character.height / 2));
             } else if (enterDoor == 1) {
                 positionPlayer(width - (character.width / 2), height - (character.height / 2) - 6);
             } else if (enterDoor == 2) {
-                positionPlayer((character.width / 2) + 7, height - (cahracter.height / 2));
+                positionPlayer((character.width / 2) + 7, height - (character.height / 2));
             } else if (enterDoor == 3) {
                 positionPlayer(width - (character.width / 2), (character.height / 2) + 6);
             }
