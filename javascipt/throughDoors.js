@@ -72,8 +72,6 @@ function hitDoor() {
             }
         }
         document.getElementById("keyNumberFound").innerHTML = numberOfKeys;
-
-        document.getElementById("ex").innerHTML = enterDoor;
     }
 }
 
