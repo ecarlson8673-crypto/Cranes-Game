@@ -174,6 +174,8 @@ function hitObstacle() {
                 hit = "left";
             }
         }
+            document.getElementById("ex").innerHTML = character.width;
+        
 
         // change position of player if it hit corner
         if (hit == "top") {
