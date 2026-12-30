@@ -12,6 +12,7 @@ function hitDoor() {
         // check if player hit door
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
             doorWentThrough = i;
+            enterDoor = i;
         }
     }
 
@@ -71,6 +72,8 @@ function hitDoor() {
             }
         }
         document.getElementById("keyNumberFound").innerHTML = numberOfKeys;
+
+        document.getElementById("ex").innerHTML = enterDoor;
     }
 }
 
