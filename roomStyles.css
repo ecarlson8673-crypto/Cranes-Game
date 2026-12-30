@@ -46,6 +46,24 @@
 }
 
 /* room 1*/
+#obstacle1_0 {
+    left: 80px;
+    top: 100px;
+    width: 20px;
+    height: 200px;
+}
+#obstacle1_1 {
+    left: 160px;
+    top: 50px;
+    width: 20px;
+    height: 80px;
+}
+#obstacle1_2 {
+    left: 160px;
+    top: 264px;
+    width: 20px;
+    height: 80px;
+}
 
 /* room 2*/
 #obstacle2_0 {
