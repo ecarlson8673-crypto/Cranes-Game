@@ -82,6 +82,12 @@
     width: 20px;
     height: 100px;
 }
+#obstacle1_6 {
+    left: 450px;
+    top: 90px;
+    width: 20px;
+    height: 200px;
+}
 
 /* room 2*/
 #obstacle2_0 {
