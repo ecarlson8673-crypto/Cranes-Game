@@ -48,6 +48,12 @@
 /* room 1*/
 
 /* room 2*/
+#obstacle2_0 {
+    left: 300px;
+    top: 200px;
+    width: 200px;
+    height: 100px;
+}
 
 /* room 3 */
 #obstacle3_0 {
