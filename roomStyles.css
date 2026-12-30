@@ -70,6 +70,18 @@
     width: 20px;
     height: 150px;
 }
+#obstacle1_4 {
+    left: 320px;
+    top: 270px;
+    width: 20px;
+    height: 100px;
+}
+#obstacle1_5 {
+    left: 320px;
+    top: 20px;
+    width: 20px;
+    height: 100px;
+}
 
 /* room 2*/
 #obstacle2_0 {
