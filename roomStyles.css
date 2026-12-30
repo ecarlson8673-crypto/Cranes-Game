@@ -160,6 +160,30 @@
 }
 
 /* room 4*/
+#obstacle4_0 {
+    left: 40px;
+    top: 300px;
+    width: 100px;
+    height: 20px;
+}
+#obstacle4_1 {
+    left: 120px;
+    top: 250px;
+    width: 100px;
+    height: 20px;
+}
+#obstacle4_2 {
+    left: 200px;
+    top: 200px;
+    width: 100px;
+    height: 20px;
+}
+#obstacle4_3 {
+    left: 280px;
+    top: 150px;
+    width: 100px;
+    height: 20px;
+}
 
 /* room 5*/
 
