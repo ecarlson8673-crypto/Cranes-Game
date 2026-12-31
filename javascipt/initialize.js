@@ -13,8 +13,8 @@
     let character = document.getElementById("playerOuter");
     character.style.display = "";
     let characterHeight = character.getBoundingClientRect().height;
-    character.style.left = `${0}px`;
-    character.style.top = `${height - characterHeight}px`;
+    character.style.left = `${width / 2}px`;
+    character.style.top = `${100 - characterHeight}px`;
 
     playerPosition[0] = 18;
     playerPosition[1] = height - characterHeight + 18;
