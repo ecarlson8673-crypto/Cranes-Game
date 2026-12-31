@@ -7,7 +7,9 @@ In the past I have always liked making games that can be played many times and a
 This game is still being made, not all of the rooms are complete. Thanks for your understanding.
 
 ### The goal of the game
-The goal of the game is to find all three keys. The keys are hidden throughout the rooms.
+The goal of the game is to find all three keys. The keys are hidden throughout the rooms. When a key is found it will appear on the home screen list of keys that are just rectangles.
+
+![Picture of the keys](<picture/Screenshot 2026-12-30 9.26.21 PM.png>)
 
 ### How to Move
 To move, use the mouse and click in the direction you want to go and the character will move. There is gravity pulling you down so you will move in a parabola.
