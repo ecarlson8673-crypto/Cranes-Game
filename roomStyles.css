@@ -396,6 +396,16 @@
 }
 
 /* room 17*/
+#obstacle17_0 {
+    left: 200px;
+    top: 100px;
+    width: 400px;
+    height: 150px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    margin-top: 14px;
+}
 
 /* room 18*/
 
