@@ -340,6 +340,12 @@
 }
 
 /* room 16*/
+#obstacle16_0 {
+    left: 450px;
+    top: 100px;
+    width: 30px;
+    height: 20px;
+}
 
 /* room 17*/
 
