@@ -278,6 +278,12 @@
 /* room 14*/
 
 /* room 15*/
+#obstacle15_0 {
+    left: 100px;
+    top: 100px;
+    width: 20px;
+    height: 20px;
+}
 
 /* room 16*/
 
