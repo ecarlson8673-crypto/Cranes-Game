@@ -173,13 +173,16 @@ body {
     top: 110px;
 }
 
-.logo {
+#logo {
     position: fixed;
     right: 5px;
     bottom: 0px;
     z-index: 90;
 }
 #logoTitle {
+    position: fixed;
+    right: 5px;
+    bottom: 0px;
     width: 50px;
     height: 50px;
     background-color: rgba(0, 0, 0, 0.5);
