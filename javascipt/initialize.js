@@ -15,7 +15,7 @@
     let characterWidth = character.getBoundingClientRect().width;
 
     playerPosition[0] = (width / 2) - (characterWidth / 2);
-    playerPosition[1] = (height / 4) - (characterHeight / 2);
+    playerPosition[1] = (height / 4) - 50;
 
     character.style.display = "";
     character.style.left = `${playerPosition[0]}px`;
