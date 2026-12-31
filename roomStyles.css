@@ -228,6 +228,18 @@
 /* room 7*/
 
 /* room 8*/
+#obstacle6_0 {
+    left: 377px;
+    top: 100px;
+    width: 36px;
+    height: 36px;
+}
+#obstacle6_1 {
+    left: 200px;
+    top: 200px;
+    width: 100px;
+    height: 20px;
+}
 
 /* room 9*/
 
