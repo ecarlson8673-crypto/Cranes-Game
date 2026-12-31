@@ -4,7 +4,7 @@
 In the past I have always liked making games that can be played many times and always be different like minesweeper or snake; games with a random element to them. For this game I decided to branch out and try to make a game that is constant with no random variables.
 
 ## NOTE:
-This game is still being made, not all of the rooms are complete. Thanks for your understanding.
+This game is still being made, not all of the rooms are complete, and only two key rooms are done. Thanks for your understanding.
 
 ### The goal of the game
 The goal of the game is to find all three keys. The keys are hidden throughout the rooms. When a key is found it will appear on the first rooms screen list of keys. The keys are the rectangles and will be filled in as the keys are found.
