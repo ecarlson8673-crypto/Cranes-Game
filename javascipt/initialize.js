@@ -15,11 +15,10 @@
     let characterWidth = character.getBoundingClientRect().width;
 
     playerPosition[0] = (width / 2) - (characterWidth / 2);
-    playerPosition[1] = (height / 4) - 50;
+    playerPosition[1] = (height / 4) - (characterHeight / 2);
 
     character.style.display = "";
-    character.style.left = `${playerPosition[0]}px`;
-    character.style.top = `${playerPosition[1]}px`;
+    positionPlayer(playerPosition[0], playerPosition[1]);
 
     let face = document.getElementById(currentFace);
     let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
