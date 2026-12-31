@@ -11,13 +11,15 @@
 
     // start character
     let character = document.getElementById("playerOuter");
-    character.style.display = "";
     let characterHeight = character.getBoundingClientRect().height;
-    character.style.left = `${width / 2}px`;
-    character.style.top = `${100 - characterHeight}px`;
+    let characterWidth = character.getBoundingClientRect().width;
 
-    playerPosition[0] = 18;
-    playerPosition[1] = height - characterHeight + 18;
+    playerPosition[0] = (width / 2) - (characterWidth / 2);
+    playerPosition[1] = (height / 4) - characterHeight + 18;
+
+    character.style.display = "";
+    character.style.left = `${playerPosition[0]}px`;
+    character.style.top = `${playerPosition[1]}px`;
 
     let face = document.getElementById(currentFace);
     let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
