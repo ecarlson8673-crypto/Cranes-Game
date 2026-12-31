@@ -13,7 +13,7 @@ function mouseUp(event) {
     mouse[1] = event.clientY;
 
     // if the character is already moving then do not change the direction or the map is showing
-    if (moving == true || showMap == true) {
+    if (moving == true || showMap == false) {
         return;
     }
 
