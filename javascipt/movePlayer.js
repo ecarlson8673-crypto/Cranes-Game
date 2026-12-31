@@ -229,7 +229,7 @@ function hitSpike() {
         let spike = document.getElementById(`thinSpike${room}_${i}`).getBoundingClientRect();
         
         // check if character is currently hitting spike i
-        if (!(character.top + character.height < spike.top + 5 || character.top > spike.top + (spike.height - 10) || character.left + character.width < spike.left + 4 || character.left > spike.left + (spike.width - 8))) {
+        if (!(character.top + character.height < spike.top + 6 || character.top > spike.top + (spike.height - 12) || character.left + character.width < spike.left + 4 || character.left > spike.left + (spike.width - 8))) {
             // move player to door they came in through if die
             /*if (enterDoor == 0) {
                 positionPlayer(width - (character.width / 2) - 7, (height / 2) - character.height);
