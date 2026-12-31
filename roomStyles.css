@@ -364,6 +364,18 @@
     width: 20px;
     height: 20px;
 }
+#obstacle16_4 {
+    left: 100px;
+    top: 50px;
+    width: 30px;
+    height: 20px;
+}
+#obstacle16_5 {
+    left: 150px;
+    top: 200px;
+    width: 30px;
+    height: 20px;
+}
 
 /* room 17*/
 
