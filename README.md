@@ -3,11 +3,11 @@
 ### Why I Made This
 In the past I have always liked making games that can be played many times and always be different like minesweeper or snake; games with a random element to them. For this game I decided to branch out and try to make a game that is constant with no random variables.
 
-### NOTE:
+## NOTE:
 This game is still being made, not all of the rooms are complete. Thanks for your understanding.
 
 ### The goal of the game
-The goal of the game is to find all three keys. The keys are hidden throughout the rooms. When a key is found it will appear on the home screen list of keys that are just rectangles.
+The goal of the game is to find all three keys. The keys are hidden throughout the rooms. When a key is found it will appear on the first rooms screen list of keys. The keys are the rectangles and will be filled in as the keys are found.
 
 ![Picture of the keys](<picture/Screenshot 2026-12-30 9.26.21 PM.png>)
 
@@ -33,4 +33,4 @@ The character can land on the gray rectangles and use them to move from room to 
 To see a map of all the rooms you have explored press the m key. An X shows the room you are currently in.
 
 ### Play Here
-Try the program here: https://ecarlson8673-crypto.github.io/Story/
+Try the program here: https://ecarlson8673-crypto.github.io/Cranes-Game/
