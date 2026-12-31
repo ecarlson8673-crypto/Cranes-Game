@@ -167,20 +167,32 @@
     height: 20px;
 }
 #obstacle4_1 {
-    left: 140px;
+    left: 150px;
     top: 250px;
     width: 100px;
     height: 20px;
 }
 #obstacle4_2 {
-    left: 240px;
+    left: 260px;
     top: 200px;
     width: 100px;
     height: 20px;
 }
 #obstacle4_3 {
-    left: 340px;
+    left: 370px;
     top: 150px;
+    width: 100px;
+    height: 20px;
+}
+#obstacle4_4 {
+    left: 480px;
+    top: 100px;
+    width: 100px;
+    height: 20px;
+}
+#obstacle4_5 {
+    left: 450px;
+    top: 200px;
     width: 100px;
     height: 20px;
 }
