@@ -223,7 +223,7 @@
             opened = localStorage.getItem("opened");
         }*/
 
-        document.getElementById("ex").innerHTML = opened;
+        document.getElementById("ex").innerHTML = localStorage.getItem("opened");
 
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
