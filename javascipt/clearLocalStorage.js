@@ -1,1 +1,28 @@
 // clear the local storage for this project. Remove keys found, rooms explored, and restart at room 0
+{
+    // key that was pressed
+    let key = "";
+
+    // timer
+    let timer;
+
+    document.addEventListener("keydown", startClearStorage);
+    function startClearStorage(event) {
+        key = event.key;
+        timer = new Date().getTime();
+    }
+
+    document.addEventListener("keyup", clearStorage);
+    function clearStorage(event) {
+        key = event.key;
+        
+        let currentTime = new Date().getTime();
+
+        // check if r key was held down more than 3 seconds
+        if (key == "r" && (timer + 3000) < currentTime) {
+            // clear the local storage
+            localStorage.clear();
+            document.getElementById("ex").innerHTML = "reset";
+        }
+    }
+}
