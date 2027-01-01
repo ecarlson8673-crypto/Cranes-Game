@@ -214,6 +214,17 @@
         <div id="stopHighLight"></div>
         </body>
     <script>
+        // check if the program has already been opened
+        var opened;
+        if (localStorage.getItem("opened") == null) {
+            opened = false;
+            localStorage.setItem("opened") = true;
+        } else {
+            opened = localStorage.getItem("opened");
+        }
+
+        document.getElementById("ex").innerHTML = opened;
+
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
             document.getElementsByClassName("text")[i].style.display = "none";
@@ -292,10 +303,13 @@
 
         // which door entered room from
         var enterDoor = 0;
+
+        // which rooms have been explored
+        var roomExplored = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
     </script>
     <script src="javascipt/textPictures.js"></script>
-    <script src="javascipt/initialize.js"></script>
     <script src="javascipt/movePlayer.js"></script>
+    <script src="javascipt/initialize.js"></script>
     <script src="javascipt/throughDoors.js"></script>
     <script src="javascipt/map.js"></script>
 </html>
