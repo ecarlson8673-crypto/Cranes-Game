@@ -15,18 +15,20 @@
     let characterWidth = character.getBoundingClientRect().width;
 
     playerPosition[0] = (width / 2) - (characterWidth / 2);
-    playerPosition[1] = (characterHeight / 2);
+    playerPosition[1] = (characterHeight);
 
     character.style.display = "";
-    positionPlayer(playerPosition[0], playerPosition[1]);
 
     let face = document.getElementById(currentFace);
-    let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
-    let faceTop = character.offsetTop - 3;
     face.style.display = "";
+
+    positionPlayer(playerPosition[0], playerPosition[1]);
+    
+/*    let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
+    let faceTop = character.offsetTop - 3;
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
-
+*/
     // add spikes to spike containers
     for (let i = 0; i < thinSpikePosition.length; i++) {
         let container = document.getElementById(`thinSpikeContainer${i}`);
