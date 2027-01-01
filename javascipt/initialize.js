@@ -17,6 +17,22 @@
     }
     document.getElementById(`mapRoom${room}`).innerHTML = "X";
 
+    // update number of keys found
+    if (keysFound[0] == true) {
+        document.getElementById("key1").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+    } else if (keysFound[1] == true) {
+        document.getElementById("key2").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+    } else if (keysFound[0] == true) {
+        document.getElementById("key3").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+    }
+    let numberOfKeys = 0;
+    for (let i = 0; i < keysFound.length; i++) {
+        if (keysFound[i] == true) {
+            numberOfKeys++;
+        }
+    }
+    document.getElementById("keyNumberFound").innerHTML = numberOfKeys;
+
     // center game area
     let screenX = window.innerWidth;
     let screenY = window.innerHeight;
