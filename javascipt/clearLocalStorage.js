@@ -9,7 +9,9 @@
     document.addEventListener("keydown", startClearStorage);
     function startClearStorage(event) {
         key = event.key;
-        timer = new Date().getTime();
+        if (key == "r") {
+            timer = new Date().getTime();
+        }
     }
 
     document.addEventListener("keyup", clearStorage);
