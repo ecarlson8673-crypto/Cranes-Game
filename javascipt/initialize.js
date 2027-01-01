@@ -9,7 +9,7 @@
     }
 
     // show map that is already explored
-    for (let i = 0; i < 24; i++) {
+    for (let i = 0; i < roomExplored.length; i++) {
         if (roomExplored[i] == true) {
             // reveal room on map
             document.getElementById(`cover${room}`).style.display = "none";

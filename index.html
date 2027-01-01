@@ -261,7 +261,7 @@
             var room = JSON.parse(localStorage.getItem("room"));
         }
 
-        document.getElementById("ex").innerHTML = opened;
+        document.getElementById("ex").innerHTML = roomExplored.length;
 
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
