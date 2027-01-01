@@ -15,7 +15,6 @@
         if (key == "r" && rKeyDown == false) {
             rKeyDown = true;
             timer = new Date().getTime();
-            document.getElementById("ex").innerHTML = timer;
         }
     }
 
@@ -32,7 +31,6 @@
             if ((timer + 3000) < currentTime) {
                 // clear the local storage
                 localStorage.clear();
-                document.getElementById("ex").innerHTML = "reset";
             }
         }
     }
