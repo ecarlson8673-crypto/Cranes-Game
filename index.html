@@ -216,14 +216,14 @@
     <script>
         // check if the program has already been opened
         var opened;
-        /*if (localStorage.getItem("opened") == null) {
+        if (localStorage.getItem("opened") == true) {
             opened = false;
             localStorage.setItem("opened") = true;
         } else {
             opened = localStorage.getItem("opened");
-        }*/
+        }
 
-        document.getElementById("ex").innerHTML = localStorage.getItem("opened");
+        document.getElementById("ex").innerHTML = opened;
 
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
