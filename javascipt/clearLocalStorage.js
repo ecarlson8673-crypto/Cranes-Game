@@ -6,7 +6,7 @@
     // timer
     let timer;
 
-    document.addEventListener("keydown", startClearStorage);
+    document.addEventListener("keypressed", startClearStorage);
     function startClearStorage(event) {
         key = event.key;
         if (key == "r") {
