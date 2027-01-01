@@ -40,11 +40,11 @@
     } else {
         // move player to door they came in through before reload
         if (enterDoor == 0) {
-            positionPlayer((character.width / 2) + 7, (height / 2));
+            positionPlayer(width - (character.width / 2) - 7, (height / 2));
         } else if (enterDoor == 1) {
             positionPlayer((width / 2), (character.height / 2) + 6);
         } else if (enterDoor == 2) {
-            positionPlayer(width - (character.width / 2) - 7, (height / 2));
+            positionPlayer((character.width / 2) + 7, (height / 2));
         } else if (enterDoor == 3) {
             positionPlayer((width / 2), height - (character.height / 2) - 6);
         }
