@@ -216,7 +216,7 @@
     <script>
         // check if the program has already been opened
         var opened = null;
-        if (localStorage.getItem("opened") == true) {
+        if (localStorage.getItem("opened") != true) {
             opened = false;
             localStorage.setItem("opened", true);
         } else {
