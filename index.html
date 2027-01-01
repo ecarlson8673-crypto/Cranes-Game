@@ -226,7 +226,7 @@
         // if first time opened then start varables new and set localStorage
         if (opened == false) {
             // which rooms have been explored
-            var roomExplored = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+            var roomExplored = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
             localStorage.setItem("roomExplored", JSON.stringify(roomExplored));
 
             // which keys have been found
@@ -260,8 +260,6 @@
             // the current room
             var room = JSON.parse(localStorage.getItem("room"));
         }
-
-        document.getElementById("ex").innerHTML = roomExplored.length;
 
         // hide elements at beginning
         for (let i = 0; i < document.getElementsByClassName("text").length; i++) {
