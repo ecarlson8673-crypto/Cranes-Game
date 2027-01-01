@@ -12,7 +12,7 @@
     for (let i = 0; i < roomExplored.length; i++) {
         if (roomExplored[i] == true) {
             // reveal room on map
-            document.getElementById(`cover${room}`).style.display = "none";
+            document.getElementById(`cover${i}`).style.display = "none";
         }
     }
     document.getElementById(`mapRoom${room}`).innerHTML = "X";
