@@ -40,11 +40,11 @@
     } else {
         // move player to door they came in through before reload
         if (enterDoor == 0) {
-            positionPlayer((character.getBoundingClientRect().width / 2) + 7, (height / 2));
+            positionPlayer(width - (character.getBoundingClientRect().width / 2) - 7, (height / 2));
         } else if (enterDoor == 1) {
             positionPlayer((width / 2), (character.getBoundingClientRect().height / 2) + 6);
         } else if (enterDoor == 2) {
-            positionPlayer(width - (character.getBoundingClientRect().width / 2) - 7, (height / 2));
+            positionPlayer((character.getBoundingClientRect().width / 2) + 7, (height / 2));
         } else if (enterDoor == 3) {
             positionPlayer((width / 2), height - (character.getBoundingClientRect().height / 2) - 6);
         }
