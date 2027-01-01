@@ -32,5 +32,8 @@ The character can land on the gray rectangles and use them to move from room to 
 ### The Map
 To see a map of all the rooms you have explored press the m key. An X shows the room you are currently in.
 
+### Reset the game
+The game automatically save what rooms you have explored on the map, how many keys you have found, and what room you are in. This means if you reload you will start in the same room. To reset the game hold down the 'r' key for three seconds then reload the website.
+
 ### Play Here
 Try the program here: https://ecarlson8673-crypto.github.io/Cranes-Game/
