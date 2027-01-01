@@ -42,11 +42,11 @@
         if (enterDoor == 0) {
             positionPlayer(width - (character.getBoundingClientRect().width / 2) - 7, (height / 2));
         } else if (enterDoor == 1) {
-            positionPlayer((width / 2), (character.getBoundingClientRect().height / 2) + 6);
+            positionPlayer((width / 2), height - (character.getBoundingClientRect().height / 2) - 6);
         } else if (enterDoor == 2) {
             positionPlayer((character.getBoundingClientRect().width / 2) + 7, (height / 2));
         } else if (enterDoor == 3) {
-            positionPlayer((width / 2), height - (character.getBoundingClientRect().height / 2) - 6);
+            positionPlayer((width / 2), (character.getBoundingClientRect().height / 2) + 6);
         }
     }
 
