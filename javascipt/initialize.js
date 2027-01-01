@@ -16,7 +16,7 @@
     let characterWidth = character.getBoundingClientRect().width;
 
     playerPosition[0] = (width / 2) - (characterWidth / 2);
-    playerPosition[1] = (characterHeight * 2);
+    playerPosition[1] = (characterHeight);
 
 
     let face = document.getElementById(currentFace);
