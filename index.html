@@ -223,6 +223,44 @@
             localStorage.setItem("opened", "true");
         }
 
+        // if first time opened then start varables new and set localStorage
+        if (opened == false) {
+            // which rooms have been explored
+            var roomExplored = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+            localStorage.setItem("roomExplored", JSON.stringify(roomExplored));
+
+            // which keys have been found
+            var keysFound = [false, false, false];
+            localStorage.setItem("keysFound", JSON.stringify(keysFound));
+            
+            // which door entered room from
+            var enterDoor = 0;
+            localStorage.setItem("enterDoor", JSON.stringify(enterDoor));
+
+            // the current face
+            var currentFace = `face${Math.ceil(Math.random() * 8)}`;
+            localStorage.setItem("currentFace", JSON.stringify(currentFace));
+            
+            // the current room
+            var room = 0;
+            localStorage.setItem("room", JSON.stringify(room));
+        } else {
+            // which rooms have been explored
+            var roomExplored = JSON.parse(localStorage.getItem("roomExplored"));
+
+            // which keys have been found
+            var keysFound = JSON.parse(localStorage.getItem("keysFound"));
+            
+            // which door entered room from
+            var enterDoor = JSON.parse(localStorage.getItem("enterDoor"));
+
+            // the current face
+            var currentFace = JSON.parse(localStorage.getItem("currentFace"));
+
+            // the current room
+            var room = JSON.parse(localStorage.getItem("room"));
+        }
+
         document.getElementById("ex").innerHTML = opened;
 
         // hide elements at beginning
@@ -238,7 +276,6 @@
         }
 
         document.getElementById("map").style.display = "none";
-        document.getElementsByClassName("door")[1].style.display = "none";
 
         // global variables
         // position of character
@@ -253,12 +290,6 @@
 
         // gravity
         const gravity = [0, -0.6];
-
-        // the current face
-        const currentFace = `face${Math.ceil(Math.random() * 8)}`;
-
-        // the current room
-        var room = 0;
 
         // number of obsticles in each room
                        // room: 0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15  16 17 18 19 20 21  22 23
@@ -297,15 +328,6 @@
 
         // check if map needs to be shown or hidden
         var showMap = true;
-
-        // which keys have been found
-        var keysFound = [false, false, false];
-
-        // which door entered room from
-        var enterDoor = 0;
-
-        // which rooms have been explored
-        var roomExplored = [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
     </script>
     <script src="javascipt/textPictures.js"></script>
     <script src="javascipt/movePlayer.js"></script>

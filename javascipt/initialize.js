@@ -1,6 +1,21 @@
 {
     // show current room player is starting in
     document.getElementById(`room${room}`).style.display = "";
+    // hide doors and show doors
+    for (let i = 0; i < 4; i++) {
+        if (roomFromDoor[room][i] == "none") {
+            document.getElementsByClassName("door")[i] = "none";
+        }
+    }
+
+    // show map that is already explored
+    for (let i = 0; i < 24; i++) {
+        if (roomExplored[i] == true) {
+            // reveal room on map
+            document.getElementById(`cover${room}`).style.display = "none";
+        }
+    }
+    document.getElementById(`mapRoom${room}`).innerHTML = "X";
 
     // center game area
     let screenX = window.innerWidth;
@@ -9,25 +24,33 @@
     document.getElementById("gameArea").style.left = `${(screenX - width) / 2}px`;
     document.getElementById("gameArea").style.top = `${(screenY - height) / 2}px`;
 
-    // start character
-    let character = document.getElementById("playerOuter");
-    character.style.display = "";
-    let characterHeight = character.getBoundingClientRect().height;
+    if (opened == false) {
+        // start character
+        let character = document.getElementById("playerOuter");
+        character.style.display = "";
+        let characterHeight = character.getBoundingClientRect().height;
 
-    playerPosition[0] = (width / 2);
-    playerPosition[1] = (characterHeight / 2);
+        playerPosition[0] = (width / 2);
+        playerPosition[1] = (characterHeight / 2);
 
 
-    let face = document.getElementById(currentFace);
-    face.style.display = "";
+        let face = document.getElementById(currentFace);
+        face.style.display = "";
 
-    positionPlayer(playerPosition[0], playerPosition[1]);
-    
-/*    let faceLeft = character.offsetLeft + (character.getBoundingClientRect().width / 2) - 9;
-    let faceTop = character.offsetTop - 3;
-    face.style.left = `${faceLeft}px`;
-    face.style.top = `${faceTop}px`;
-*/
+        positionPlayer(playerPosition[0], playerPosition[1]);
+    } else {
+        // move player to door they came in through before reload
+        if (enterDoor == 0) {
+            positionPlayer(width - (character.width / 2) - 7, (height / 2));
+        } else if (enterDoor == 1) {
+            positionPlayer((width / 2), height - (character.height / 2) - 6);
+        } else if (enterDoor == 2) {
+            positionPlayer((character.width / 2) + 7, (height / 2));
+        } else if (enterDoor == 3) {
+            positionPlayer((width / 2), (character.height / 2) + 6);
+        }
+    }
+
     // add spikes to spike containers
     for (let i = 0; i < thinSpikePosition.length; i++) {
         let container = document.getElementById(`thinSpikeContainer${i}`);

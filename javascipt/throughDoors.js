@@ -13,6 +13,7 @@ function hitDoor() {
         if (!(character.top + character.height < door.top || character.top > door.top + door.height || character.left + character.width < door.left || character.left > door.left + door.width)) {
             doorWentThrough = i;
             enterDoor = i;
+            localStorage.setItem("enterDoor", JSON.stringify(enterDoor));
         }
     }
 
@@ -24,6 +25,7 @@ function hitDoor() {
         // move to next room
         if (roomFromDoor[room][doorWentThrough] != "none") {
             room = roomFromDoor[room][doorWentThrough];
+            localStorage.setItem("room", JSON.stringify(room));
         }
 
         // show the current room and hide old room
@@ -63,6 +65,7 @@ function hitDoor() {
             keysFound[2] = true;
             document.getElementById("key3").style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
         }
+        localStorage.setItem("keysFound", JSON.stringify(keysFound));
 
         // update number of keys found on intro screen
         let numberOfKeys = 0;
@@ -75,6 +78,7 @@ function hitDoor() {
 
         // expore room set to true
         roomExplored[room] = true;
+        localStorage.setItem("roomExplored", JSON.stringify(roomExplored));
     }
 }
 
