@@ -4,7 +4,7 @@
     // hide doors and show doors
     for (let i = 0; i < 4; i++) {
         if (roomFromDoor[room][i] == "none") {
-            document.getElementsByClassName("door")[i] = "none";
+            document.getElementsByClassName("door")[i].style.display = "none";
         }
     }
 
