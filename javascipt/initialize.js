@@ -23,19 +23,18 @@
 
     document.getElementById("gameArea").style.left = `${(screenX - width) / 2}px`;
     document.getElementById("gameArea").style.top = `${(screenY - height) / 2}px`;
+    
+    let face = document.getElementById(currentFace);
+    face.style.display = "";
+    let character = document.getElementById("playerOuter");
+    character.style.display = "";
 
     if (opened == false) {
         // start character
-        let character = document.getElementById("playerOuter");
-        character.style.display = "";
         let characterHeight = character.getBoundingClientRect().height;
 
         playerPosition[0] = (width / 2);
         playerPosition[1] = (characterHeight / 2);
-
-
-        let face = document.getElementById(currentFace);
-        face.style.display = "";
 
         positionPlayer(playerPosition[0], playerPosition[1]);
     } else {
