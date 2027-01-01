@@ -26,12 +26,14 @@
         let currentTime = new Date().getTime();
 
         // check if r key was held down more than 3 seconds
-        if (key == "r" && (timer + 3000) < currentTime) {
+        if (key == "r") {
             rKeyDown = false;
 
-            // clear the local storage
-            localStorage.clear();
-            document.getElementById("ex").innerHTML = "reset";
+            if ((timer + 3000) < currentTime) {
+                // clear the local storage
+                localStorage.clear();
+                document.getElementById("ex").innerHTML = "reset";
+            }
         }
     }
 }
