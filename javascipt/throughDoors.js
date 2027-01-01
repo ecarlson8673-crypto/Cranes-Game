@@ -72,6 +72,9 @@ function hitDoor() {
             }
         }
         document.getElementById("keyNumberFound").innerHTML = numberOfKeys;
+
+        // expore room set to true
+        roomExplored[room] = true;
     }
 }
 
