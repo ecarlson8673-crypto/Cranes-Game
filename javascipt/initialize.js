@@ -9,13 +9,13 @@
     }
 
     // show map that is already explored
-    /*for (let i = 0; i < roomExplored.length; i++) {
+    for (let i = 0; i < roomExplored.length; i++) {
         if (roomExplored[i] == true) {
             // reveal room on map
             document.getElementById(`cover${i}`).style.display = "none";
         }
     }
-    document.getElementById(`mapRoom${room}`).innerHTML = "X";*/
+    document.getElementById(`mapRoom${room}`).innerHTML = "X";
 
     // center game area
     let screenX = window.innerWidth;
